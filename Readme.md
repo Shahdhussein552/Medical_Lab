@@ -40,27 +40,27 @@ The **Medical Laboratory Analytics Dashboard** is an interactive Power BI report
 ## 📸 Dashboard Preview
 
 ### 1. Cover Page
-<p align="center"><img src="images/Capture1.PNG" alt="Cover page" width="90%" /></p>
+<p align="center"><img src="Capture1.PNG" alt="Cover page" width="90%" /></p>
 
 > *Project title with navigation buttons to the four analysis pages.*
 
 ### 2. Executive Overview
-<p align="center"><img src="images/Capture2.PNG" alt="Executive Overview" width="90%" /></p>
+<p align="center"><img src="Capture2.PNG" alt="Executive Overview" width="90%" /></p>
 
 > *Headline KPIs, orders by branch, revenue by quarter, visit type split and orders by test category.*
 
 ### 3. Financial Analysis
-<p align="center"><img src="images/Capture3.PNG" alt="Financial Analysis" width="90%" /></p>
+<p align="center"><img src="Capture3.PNG" alt="Financial Analysis" width="90%" /></p>
 
 > *Revenue, discounts and home-visit fees, revenue by test, category and branch, and orders by payment type.*
 
 ### 4. Operational Analysis
-<p align="center"><img src="images/Capture4.PNG" alt="Operational Analysis" width="90%" /></p>
+<p align="center"><img src="Capture4.PNG" alt="Operational Analysis" width="90%" /></p>
 
 > *Turnaround time, delay hours, SLA status, TAT by branch and category, and delayed orders by weekday.*
 
 ### 5. Patient Analysis
-<p align="center"><img src="images/Capture5.PNG" alt="Patient Analysis" width="90%" /></p>
+<p align="center"><img src="Capture5.PNG" alt="Patient Analysis" width="90%" /></p>
 
 > *Unique and repeat patients, satisfaction, gender, age groups and result status.*
 
@@ -78,7 +78,7 @@ The **Medical Laboratory Analytics Dashboard** is an interactive Power BI report
 
 ## 📂 Dataset
 
-Source file: [`Lab_data.xlsx`](Lab_data.xlsx), sheet `medical_lab` (**3,000 rows × 22 columns**).
+Source file: [`Lab data.xlsx`](Lab%20data.xlsx), sheet `medical_lab` (**3,000 rows × 22 columns**).
 
 | Group | Columns |
 | :--- | :--- |
@@ -218,23 +218,22 @@ AVERAGEX (
 
 ```
 📦 Medical-Lab-Analytics-Dashboard
- ┣ 📄 README.md
- ┣ 📊 final_project.pbix
- ┣ 📥 Lab_data.xlsx
- ┗ 📁 images
-    ┣ 🖼️ Capture1.PNG  (Cover)
-    ┣ 🖼️ Capture2.PNG  (Executive Overview)
-    ┣ 🖼️ Capture3.PNG  (Financial Analysis)
-    ┣ 🖼️ Capture4.PNG  (Operational Analysis)
-    ┗ 🖼️ Capture5.PNG  (Patient Analysis)
+ ┣ 📄 Readme.md
+ ┣ 📊 final project.pbix
+ ┣ 📥 Lab data.xlsx
+ ┣ 🖼️ Capture1.PNG  (Cover)
+ ┣ 🖼️ Capture2.PNG  (Executive Overview)
+ ┣ 🖼️ Capture3.PNG  (Financial Analysis)
+ ┣ 🖼️ Capture4.PNG  (Operational Analysis)
+ ┗ 🖼️ Capture5.PNG  (Patient Analysis)
 ```
 
 ---
 
 ## ⬇️ Download
 
-- 📊 [final_project.pbix](final_project.pbix): open with **Power BI Desktop**.
-- 📥 [Lab_data.xlsx](Lab_data.xlsx): the source dataset.
+- 📊 [final project.pbix](final%20project.pbix): open with **Power BI Desktop**.
+- 📥 [Lab data.xlsx](Lab%20data.xlsx): the source dataset.
 
 ---
 
@@ -252,7 +251,7 @@ AVERAGEX (
 
 <div align="center">
 
-<b>Your Name</b>
+<b>Shahd Hussein</b>
 <br />
 <i>Data Analyst | Power BI</i>
 
