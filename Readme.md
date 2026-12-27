@@ -254,6 +254,8 @@ AVERAGEX (
 <b>Shahd Hussein</b>
 <br />
 <i>Data Analyst | Power BI</i>
+<br /><br />
+<a href="https://www.linkedin.com/in/shahd-hussein-75550b290/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
 
